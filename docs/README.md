@@ -33,6 +33,7 @@ As 17 tabelas do PostgreSQL com tipos, chaves e restrições. As linhas usam a n
 | --- | --- |
 | `schoolsync.dbml` | Modelo do banco em DBML, com uma nota em cada coluna. Abre no [dbdiagram.io](https://dbdiagram.io). |
 | `schoolsync.sql` | O mesmo modelo em SQL do PostgreSQL, gerado a partir do DBML. |
-| `*.svg` | As versões editáveis dos diagramas (os `.png` são gerados a partir delas). |
+| `*.drawio` | Os diagramas editáveis no draw.io: abra o arquivo em [app.diagrams.net](https://app.diagrams.net) ou na extensão Draw.io Integration do VS Code. Depois de editar, exporte o PNG de novo. |
+| `*.svg` | Os diagramas em SVG, que geram os `.png` desta página. |
 
 O banco da API é criado e atualizado pelo Hibernate (`ddl-auto: update`), então o `schoolsync.sql` serve de referência e para montar um banco igual do zero. Se o DBML mudar, gere o SQL de novo a partir dele (pelo dbdiagram.io, em *Export > PostgreSQL*, ou com `npx @dbml/cli dbml2sql schoolsync.dbml --postgres`).
